@@ -36,7 +36,7 @@
     <!-- System dependencies for both versions -->
     <depend>eigen</depend>
     <depend>libopencv-dev</depend>
-    <depend>libopencv-contrib-dev</depend>
+    <!-- libopencv-contrib-dev is only needed with -DENABLE_ARUCO_TAGS=ON (off by default here) -->
     <depend>boost</depend>
 
     <!-- Note the export is required to expose the executables -->
